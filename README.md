@@ -40,6 +40,13 @@ Domain-specific API integration and data access.
 | **[worldcat-api](worldcat-api/)** | Search WorldCat for bibliographic data, ISBNs, library holdings | MIT |
 | **[omeka-s](omeka-s/)** | Expert Omeka S development - themes, modules, Docker configuration | MIT |
 
+### 💡 Ideas
+Brainstorming and exploring options.
+
+| Skill | Description | License |
+|-------|-------------|---------|
+| **[idea](idea/)** | Generate a wide field of options from several angles when brainstorming | MIT |
+
 ### 🔧 Meta
 Tools for working with skills themselves.
 
